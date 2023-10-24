@@ -1,7 +1,7 @@
 # Music Streaming Service Java Application 
 ## This is a basic console application that emulates the main features of a music streaming service
 
- Here's an overview of what the code does:
+ Here's a breakdown of the program:
 
 1. Importing Necessary Libraries:
    - The code imports several Java libraries, including ArrayList, Iterator, List, and Scanner. These libraries are used for managing song data, iterating through collections, and receiving user input.
